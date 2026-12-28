@@ -12,6 +12,7 @@ export default tseslint.config(
       '**/test-results/**',
       '.remember/**',
       'docs/**',
+      'site/public/static/**',
     ],
   },
   ...tseslint.configs.recommended,
